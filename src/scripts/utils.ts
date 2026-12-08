@@ -88,7 +88,13 @@ export function itemDishToString(dishes: Dish[], includeCode?: boolean): string 
   try {
 
     for (const dish of dishes) {
-      str.push([dishesCache[dish.id].code, `${includeCode ? `${dishesCache[dish.id].code}` : ''} - ${ingredientIdToName(dish.id)} x${dish.quantity}`]);
+      const code = Number(dishesCache[dish.id].code);
+      if (code < 0) {
+        // Force element with a non valid code to the end of the list
+        str.push([Infinity.toString(), `- ${ingredientIdToName(dish.id)} x${dish.quantity}`]);
+      } else {
+        str.push([dishesCache[dish.id].code, `${includeCode ? `${dishesCache[dish.id].code}` : ''} - ${ingredientIdToName(dish.id)} x${dish.quantity}`]);
+      }
     }
 
   } catch (error) {
