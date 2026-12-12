@@ -45,9 +45,14 @@ export function Dish({
       >
         <div
           className="flex gap-05"
-        >
-          <span className="dish-code">{dish.code}</span>
-          -
+        > 
+          {
+          Number(dish.code) > 0 &&
+            <>
+              <span className="dish-code">{dish.code}</span>
+              -
+            </>
+          }
           <span className="dish-name">{dish.name}</span>
         </div>
         <span className="dish-price flex text-small">{dish.price} €</span>

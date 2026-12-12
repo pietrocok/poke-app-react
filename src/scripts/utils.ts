@@ -88,7 +88,13 @@ export function itemDishToString(dishes: Dish[], includeCode?: boolean): string 
   try {
 
     for (const dish of dishes) {
-      str.push([dishesCache[dish.id].code, `${includeCode ? `${dishesCache[dish.id].code}` : ''} - ${ingredientIdToName(dish.id)} x${dish.quantity}`]);
+      const code = Number(dishesCache[dish.id].code);
+      if (code < 0) {
+        // Force element with a non valid code to the end of the list
+        str.push([Infinity.toString(), `- ${ingredientIdToName(dish.id)} x${dish.quantity}`]);
+      } else {
+        str.push([dishesCache[dish.id].code, `${includeCode ? `${dishesCache[dish.id].code}` : ''} - ${ingredientIdToName(dish.id)} x${dish.quantity}`]);
+      }
     }
 
   } catch (error) {
@@ -100,13 +106,13 @@ export function itemDishToString(dishes: Dish[], includeCode?: boolean): string 
     const codA = a[0];
     const codB = b[0];
 
-    if(Number(codA) && Number(codB)) {
+    if (Number(codA) && Number(codB)) {
       // padstart let us compare number with different number of digits
       return codA.padStart(6, '0').localeCompare(codB.padStart(6, '0'));
     }
 
     // handles codes with text part
-    
+
     // extract numeric and text part for individual compare
     const matchA = codA.match(/(\d+)(\w*)/);
     const matchB = codB.match(/(\d+)(\w*)/);
@@ -116,7 +122,7 @@ export function itemDishToString(dishes: Dish[], includeCode?: boolean): string 
 
     const numOrder = partsA[0].padStart(6, '0').localeCompare(partsB[0].padStart(6, '0'));
 
-    if(numOrder !== 0) {
+    if (numOrder !== 0) {
       return numOrder;
     }
 
@@ -131,7 +137,7 @@ export const hasItem = (items: (Poke | DishSelection)[], itemId: string) => {
 }
 
 // Cache dishes price on load
-const dishesCache: { [key: string]: {price: number, code: string} } = {};
+const dishesCache: { [key: string]: { price: number, code: string } } = {};
 for (const _dishes of Object.values(appConfig.menu)) {
   for (const dish of _dishes) {
     dishesCache[ingredientNameToId(dish.name)] = {
@@ -282,3 +288,79 @@ export const importOldFavorites = () => {
 }
 
 importOldFavorites();
+
+
+export const clearLegacyFavorites = () => {
+
+  const storageValue = localStorage.getItem('poke-favorites');
+  if (storageValue == null) return;
+
+  try {
+    const favorites = JSON.parse(storageValue) as (Poke | DishSelection)[];
+    const updateFavorites: (Poke | DishSelection)[] = [];
+
+    for (const favorite of favorites) {
+      console.log(favorite);
+
+      if (isPoke(favorite) && isValidPoke(favorite)) {
+        updateFavorites.push(favorite);
+      }
+
+      if (isDishSelection(favorite) && isValidDishSelection(favorite)) {
+        updateFavorites.push(favorite);
+      }
+    }
+
+    localStorage.setItem('poke-favorites', JSON.stringify(updateFavorites));
+  } catch (e) {
+    console.warn('Errore durante la migrazione dei preferiti', e);
+    localStorage.removeItem('poke-favorites');
+  }
+}
+
+
+/**
+ * Check if the poke is still valid or if some of it's element are not anymore
+ * @param poke 
+ * @returns false if at least one mismatch is found
+ */
+export function isValidPoke(poke: Poke): boolean {
+
+  // Size check
+  if (!(poke.size in config.sizes)) return false;
+
+  // Ingredients checks
+  for (const [group, ingredients] of Object.entries(poke.ingredients)) {
+    if (!(group in config.groups)) return false;
+
+    for (const ingredient of ingredients) {
+      const configGroup = config.groups[group];
+
+      if (!configGroup) return false;
+
+      const found = configGroup.options.some(
+        option => ingredientNameToId(option.name) === ingredient.id
+      );
+
+      if (!found) return false;
+    }
+  }
+
+  return true;
+}
+
+/**
+ * Check if the dishes in the selection are valid
+ * @param dishSelection 
+ * @returns false if at least one dish in the selection is not valid
+ */
+export function isValidDishSelection(dishSelection: DishSelection): boolean {
+
+  for (const dish of dishSelection.dishes) {
+    if (!(dish.id in dishesCache)) {
+      return false;
+    }
+  }
+
+  return true;
+}

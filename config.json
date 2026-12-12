@@ -233,504 +233,678 @@
       "order": 3
     }
   },
+  "menu_version": "2",
   "menu": {
-    "antipasti": [
+    "ANTIPASTO CALDO": [
       {
-        "name": "involtini primavera",
+        "name": "Involtini primavera",
         "price": 2,
-        "code": "1"
+        "code": "300"
       },
       {
-        "name": "goma wakame",
+        "name": "Tost di gamberi",
         "price": 4,
-        "code": "2"
+        "code": "301"
       },
       {
-        "name": "nuvolette di gamberi",
+        "name": "Nuvolette di gamberi",
         "price": 2,
-        "code": "3"
+        "code": "302"
       },
       {
-        "name": "verdura agropiccante",
-        "price": 4,
-        "code": "4"
+        "name": "Verdure mista fritto",
+        "price": 4.5,
+        "code": "303"
       },
       {
-        "name": "toast di gamberi",
-        "price": 4,
-        "code": "4a"
-      },
-      {
-        "name": "antipasto assortito",
-        "price": 4,
-        "code": "5"
-      },
-      {
-        "name": "antipasto di mare freddo",
-        "price": 5,
-        "code": "5a"
-      },
-      {
-        "name": "frutti di mare fritti",
+        "name": "Antipasto assortito",
         "price": 6,
-        "code": "6"
+        "code": "304"
       },
       {
-        "name": "vedrura mista fritto",
-        "price": 4,
-        "code": "7"
+        "name": "Frutti mare fritto",
+        "price": 6.5,
+        "code": "305"
       },
       {
-        "name": "cocktail di gamberi",
-        "price": 6,
-        "code": "7a"
-      },
-      {
-        "name": "ravioli con carne al vapore",
-        "price": 4,
-        "code": "8"
-      },
-      {
-        "name": "ravioli di verdure al vapore",
-        "price": 4,
-        "code": "8a"
-      },
-      {
-        "name": "ravioli alla griglia",
-        "price": 4,
-        "code": "9"
-      },
-      {
-        "name": "ciao mai (ravioli misti carne e pesce)",
-        "price": 4,
-        "code": "10"
-      },
-      {
-        "name": "patate fritte",
+        "name": "Patatine fritte",
         "price": 3,
-        "code": "11"
+        "code": "306"
       },
       {
-        "name": "ravioli di gamberi",
+        "name": "Edamame",
         "price": 4,
-        "code": "11a"
+        "code": "307"
       }
     ],
-    "zuppe": [
+    "ANTIPASTO FREDDO": [
       {
-        "name": "zuppa pechinese",
-        "price": 4,
-        "code": "12"
+        "name": "Antipasto di mare freddo",
+        "price": 7,
+        "code": "308"
       },
       {
-        "name": "zuppa mais",
-        "price": 4,
-        "code": "14"
+        "name": "Cocktail gamberi",
+        "price": 6,
+        "code": "309"
       },
       {
-        "name": "zuppa spaghetti di soia con funghi",
+        "name": "Alghe wakame",
         "price": 4,
-        "code": "15"
+        "code": "310"
       },
       {
-        "name": "zuppa di granchio e asparagi",
+        "name": "Verdure agropiccante",
         "price": 4,
-        "code": "16"
+        "code": "311"
       }
     ],
-    "paste e riso": [
+    "RAVIOLI": [
       {
-        "name": "riso alla cantonese",
+        "name": "Ravioli di carne",
         "price": 4,
-        "code": "18"
+        "code": "312"
       },
       {
-        "name": "riso con gamberetti",
-        "price": 4.5,
-        "code": "19"
-      },
-      {
-        "name": "riso con gamberi carne e pollo piccante",
-        "price": 4.5,
-        "code": "19a"
-      },
-      {
-        "name": "riso con curry",
+        "name": "Ravioli di carne alla griglia",
         "price": 4,
-        "code": "20"
+        "code": "313"
       },
       {
-        "name": "riso con verdure",
+        "name": "Ravioli xiaomai",
         "price": 4,
-        "code": "20a"
+        "code": "314"
       },
       {
-        "name": "riso con frutti di mare",
+        "name": "Ravioli di verdure",
+        "price": 4,
+        "code": "315"
+      },
+      {
+        "name": "Ravioli di gamberi",
+        "price": 4,
+        "code": "316"
+      },
+      {
+        "name": "Gyoza di mazo",
         "price": 5,
-        "code": "21"
+        "code": "317"
       },
       {
-        "name": "gnocchi di riso con gamberretti",
-        "price": 4,
-        "code": "22"
-      },
-      {
-        "name": "spaghetti di riso cinesi",
-        "price": 4,
-        "code": "23"
-      },
-      {
-        "name": "spaghetti di soia con carne piccanti",
-        "price": 4,
-        "code": "24"
-      },
-      {
-        "name": "spaghetti di soia con verdure",
-        "price": 4,
-        "code": "25"
-      },
-      {
-        "name": "spaghetti di soia con gamberretti",
-        "price": 4.5,
-        "code": "25a"
-      },
-      {
-        "name": "spaghetti con gamberreti",
-        "price": 4.5,
-        "code": "26"
-      },
-      {
-        "name": "spaghetti con verdure",
-        "price": 4,
-        "code": "27"
-      },
-      {
-        "name": "spaghetti alla piastra con frutti di mare",
+        "name": "Gyoza di merluzzo",
         "price": 5,
-        "code": "28"
+        "code": "318"
       },
       {
-        "name": "riso bianco",
+        "name": "Gyoza di calamaro e totano",
+        "price": 5,
+        "code": "319"
+      },
+      {
+        "name": "Gyoza di vegetariano",
+        "price": 5,
+        "code": "320"
+      },
+      {
+        "name": "Gyoza colorati",
+        "price": 5,
+        "code": "321"
+      },
+      {
+        "name": "Pane bianco",
+        "price": 3,
+        "code": "322"
+      },
+      {
+        "name": "Pane bianco con crema",
+        "price": 4,
+        "code": "323"
+      },
+      {
+        "name": "Pao zi",
+        "price": 5,
+        "code": "324"
+      }
+    ],
+    "ZUPPA": [
+      {
+        "name": "Zuppa pechinese",
+        "price": 4,
+        "code": "325"
+      },
+      {
+        "name": "Zuppa mais",
+        "price": 4,
+        "code": "326"
+      },
+      {
+        "name": "Zuppa granchio e asparagi",
+        "price": 4,
+        "code": "327"
+      },
+      {
+        "name": "Zuppa di miso",
+        "price": 4,
+        "code": "328"
+      },
+      {
+        "name": "Rame gamberi verdure",
+        "price": 6,
+        "code": "329"
+      }
+    ],
+    "PASTA E RISO": [
+      {
+        "name": "Riso bianco",
         "price": 2,
-        "code": "29a"
+        "code": "330"
+      },
+      {
+        "name": "Riso piccante gamberi carne cipollotti",
+        "price": 5,
+        "code": "331"
+      },
+      {
+        "name": "Riso con verdure misti",
+        "price": 4.5,
+        "code": "332"
+      },
+      {
+        "name": "Riso con salmone cotto",
+        "price": 5,
+        "code": "333"
+      },
+      {
+        "name": "Riso cantonese",
+        "price": 4.5,
+        "code": "334"
+      },
+      {
+        "name": "Riso con gamberetti piselli",
+        "price": 5,
+        "code": "335"
+      },
+      {
+        "name": "Riso con curry piselli",
+        "price": 4.5,
+        "code": "336"
+      },
+      {
+        "name": "Riso thai gamberi curry",
+        "price": 5,
+        "code": "337"
+      },
+      {
+        "name": "Riso con con frutti mare",
+        "price": 5.5,
+        "code": "338"
+      },
+      {
+        "name": "Gnocchi di riso con gamberetti",
+        "price": 4.5,
+        "code": "339"
+      },
+      {
+        "name": "Spaghetti di riso con gamberi verdure",
+        "price": 4.5,
+        "code": "340"
+      },
+      {
+        "name": "Spaghetti di soia con carne peperoni piccante",
+        "price": 4.5,
+        "code": "341"
+      },
+      {
+        "name": "Spaghetti di soia con gamberetti verdure",
+        "price": 5,
+        "code": "342"
+      },
+      {
+        "name": "Spaghetti con gamberetti verdure",
+        "price": 5,
+        "code": "343"
+      },
+      {
+        "name": "Spaghetti con verdure misti",
+        "price": 4.5,
+        "code": "344"
+      },
+      {
+        "name": "Spaghetti alla piastra con frutti di mare",
+        "price": 6,
+        "code": "345"
+      },
+      {
+        "name": "Spaghetti udon con manzo",
+        "price": 6,
+        "code": "346"
+      },
+      {
+        "name": "Spaghetti udon con pollo verdure",
+        "price": 6,
+        "code": "347"
+      },
+      {
+        "name": "Spaghetti udon con gamberi verdure",
+        "price": 6,
+        "code": "348"
+      },
+      {
+        "name": "Spaghetti udon con gamberi zucchini curry",
+        "price": 6,
+        "code": "349"
+      },
+      {
+        "name": "Spaghetti udon con salmone cotto piccante",
+        "price": 6,
+        "code": "350"
       }
     ],
-    "pollo": [
+    "POLLO": [
       {
-        "name": "pollo con mandorle",
-        "price": 5.00,
-        "code": "30"
+        "name": "Pollo con mandorle",
+        "price": 5,
+        "code": "351"
       },
       {
-        "name": "pollo con verdure miste",
-        "price": 5.00,
-        "code": "31"
+        "name": "Pollo con verdure miste",
+        "price": 5,
+        "code": "352"
       },
       {
-        "name": "pollo con bambu e funghi cinesi",
-        "price": 5.00,
-        "code": "32"
+        "name": "Pollo con bambu e funghi cinese",
+        "price": 5,
+        "code": "353"
       },
       {
-        "name": "pollo in salsa agro dolce",
-        "price": 5.00,
-        "code": "33"
+        "name": "Pollo in salsa agrodolce",
+        "price": 5,
+        "code": "354"
       },
       {
-        "name": "pollo piccante",
-        "price": 5.00,
-        "code": "34"
+        "name": "Pollo piccante",
+        "price": 5,
+        "code": "355"
       },
       {
-        "name": "pollo al curry",
-        "price": 5.00,
-        "code": "35"
+        "name": "Pollo al curry",
+        "price": 5,
+        "code": "356"
       },
       {
-        "name": "pollo fritto",
-        "price": 5.00,
-        "code": "36"
+        "name": "Pollo fritto",
+        "price": 5,
+        "code": "357"
       },
       {
-        "name": "pollo al lomone",
-        "price": 5.00,
-        "code": "37"
+        "name": "Pollo limone",
+        "price": 5,
+        "code": "358"
       },
       {
-        "name": "pollo con gamberetti e funghi",
-        "price": 5.00,
-        "code": "38"
+        "name": "Pollo con gamberetti e funghi",
+        "price": 7,
+        "code": "359"
       },
       {
-        "name": "pollo con anacardi",
-        "price": 5.00,
-        "code": "39a"
+        "name": "Pollo con anacardi",
+        "price": 5,
+        "code": "360"
       },
       {
-        "name": "spiedini di pollo alla griglia",
-        "price": 5.00,
-        "code": "01"
+        "name": "Spiedini di pollo alla griglia",
+        "price": 5,
+        "code": "361"
+      },
+      {
+        "name": "Tempura di pollo",
+        "price": 4,
+        "code": "362"
       }
     ],
-    "maiale": [
+    "MANZO": [
       {
-        "code": "50",
-        "name": "maiale piccante",
-        "price": 5
+        "name": "Manzo cipolle",
+        "price": 6.5,
+        "code": "363"
       },
       {
-        "code": "51",
-        "name": "maiale con verdure miste",
-        "price": 5
+        "name": "Manzo con bambù funghi cinese",
+        "price": 6.5,
+        "code": "364"
       },
       {
-        "code": "52",
-        "name": "maiale con fughi e bambu",
-        "price": 5
+        "name": "Manzo piccante",
+        "price": 6.5,
+        "code": "365"
       },
       {
-        "code": "53",
-        "name": "maiale in salsa agro dolce",
-        "price": 5
+        "name": "Manzo con peperoni",
+        "price": 6.5,
+        "code": "366"
       },
       {
-        "code": "54",
-        "name": "puntine di maiale alla griglia",
-        "price": 5
+        "name": "Manzo con verdure",
+        "price": 6.5,
+        "code": "367"
       },
       {
-        "code": "56",
-        "name": "maiale alla piastra",
-        "price": 5
+        "name": "Manzo alla piastra",
+        "price": 7,
+        "code": "368"
       }
     ],
-    "manzo": [
+    "MAIALE": [
       {
-        "code": "60",
-        "name": "manzo con cipolle",
-        "price": 6
+        "name": "Maiale piccante",
+        "price": 5.5,
+        "code": "369"
       },
       {
-        "code": "61",
-        "name": "manzo con verdure miste",
-        "price": 6
+        "name": "Maiale con verdure miste",
+        "price": 5.5,
+        "code": "370"
       },
       {
-        "code": "62",
-        "name": "manzo con bambu e funghi",
-        "price": 6
+        "name": "Maiale con funghi bambu",
+        "price": 5.5,
+        "code": "371"
       },
       {
-        "code": "63",
-        "name": "manzo piccante",
-        "price": 6
+        "name": "Maiale in salsa agro dolce",
+        "price": 5.5,
+        "code": "372"
       },
       {
-        "code": "64",
-        "name": "manzo con peperoni",
-        "price": 6
+        "name": "Maiale alla piastra",
+        "price": 7,
+        "code": "373"
       },
       {
-        "code": "66",
-        "name": "manzo alla piastra",
-        "price": 6
+        "name": "Puntine di maiale alla griglia",
+        "price": 6,
+        "code": "374"
       }
     ],
-    "gamberetti": [
+    "GAMBERETTI": [
       {
-        "code": "70",
-        "name": "gamberetti fritti",
-        "price": 6
+        "name": "Gamberetti con bambù funghi cinese",
+        "price": 6.5,
+        "code": "375"
       },
       {
-        "code": "71",
-        "name": "gamberetti con verdure miste",
-        "price": 6
+        "name": "Gamberi in agrodolce",
+        "price": 6.5,
+        "code": "376"
       },
       {
-        "code": "72",
-        "name": "gamberetti bambu e funghi",
-        "price": 6
+        "name": "Gamberetti sale pepe",
+        "price": 6.5,
+        "code": "377"
       },
       {
-        "code": "73",
-        "name": "gamberetti agro dolce",
-        "price": 6
+        "name": "Gamberetti con limone",
+        "price": 6.5,
+        "code": "378"
       },
       {
-        "code": "74",
-        "name": "gamberetti alla griglia",
-        "price": 6
+        "name": "Gamberetti alla piastra",
+        "price": 7,
+        "code": "379"
       },
       {
-        "code": "75",
-        "name": "gamberetti sei colori",
-        "price": 6
+        "name": "Gamberetti al curry",
+        "price": 6.5,
+        "code": "380"
       },
       {
-        "code": "76",
-        "name": "gamberetti con limone",
-        "price": 6
+        "name": "Gamberetti piccanti",
+        "price": 6.5,
+        "code": "381"
       },
       {
-        "code": "77",
-        "name": "gamberetti alla piastra",
-        "price": 7
+        "name": "Gamberetti verdure miste",
+        "price": 6.5,
+        "code": "382"
       },
       {
-        "code": "78",
-        "name": "gamberetti al curry",
-        "price": 6
+        "name": "Gamberetti fritti",
+        "price": 6.5,
+        "code": "383"
       },
       {
-        "code": "79",
-        "name": "gamberetti piccanti",
-        "price": 6
+        "name": "Spiedini di gamberi alla griglia",
+        "price": 6.5,
+        "code": "384"
       },
       {
-        "code": "03",
-        "name": "spiedini di gamberi alla griglia",
-        "price": 6
+        "name": "Tempura di gamberi",
+        "price": 4.5,
+        "code": "385"
       }
     ],
-    "calamari": [
+    "CALAMARI": [
       {
-        "code": "84",
-        "name": "calamari fritti",
-        "price": 6
+        "name": "Calamari fritti",
+        "price": 6.5,
+        "code": "386"
       },
       {
-        "code": "85",
-        "name": "calamari con pepperoni",
-        "price": 6
+        "name": "Calamari con pepperoni",
+        "price": 6.5,
+        "code": "387"
       },
       {
-        "code": "86",
-        "name": "calamari piccante",
-        "price": 6
+        "name": "Calamari piccante",
+        "price": 6.5,
+        "code": "388"
       },
       {
-        "code": "87",
-        "name": "calamari alla piastra",
-        "price": 6
+        "name": "Calamari alla piastra",
+        "price": 7,
+        "code": "389"
       },
       {
-        "code": "87a",
-        "name": "calamari bambu e funghi",
-        "price": 6
-      },
-      {
-        "code": "93",
-        "name": "frutti di mare alla piastra",
-        "price": 8
+        "name": "Calamari bambu e funghi",
+        "price": 6.5,
+        "code": "390"
       }
     ],
-    "gamberoni": [
+    "GAMBERONI": [
       {
-        "code": "95",
-        "name": "gamberoni piccante",
-        "price": 8
+        "name": "Gamberoni piccante",
+        "price": 8,
+        "code": "391"
       },
       {
-        "code": "96",
-        "name": "gamberoni stufati",
-        "price": 8
+        "name": "Gamberoni alla griglia",
+        "price": 8,
+        "code": "392"
       },
       {
-        "code": "97",
-        "name": "gamberoni alla griglia",
-        "price": 8
-      },
-      {
-        "code": "98",
-        "name": "gamberoni alla piastra",
-        "price": 8
+        "name": "Gamberoni alla piastra",
+        "price": 8,
+        "code": "393"
       }
     ],
-    "omelette": [
+    "GRIGLIATA": [
       {
-        "code": "100",
-        "name": "omelette con gamberi",
-        "price": 4
+        "name": "Salmone griglia",
+        "price": 7,
+        "code": "394"
       },
       {
-        "code": "101",
-        "name": "omelette con granchio",
-        "price": 4
+        "name": "Tonno griglia",
+        "price": 9,
+        "code": "395"
       },
       {
-        "code": "102",
-        "name": "omelette con pollo",
-        "price": 4
+        "name": "Seppio alla griglia",
+        "price": 7,
+        "code": "396"
+      },
+      {
+        "name": "Spiedino di salmone",
+        "price": 7,
+        "code": "397"
+      },
+      {
+        "name": "Spiedino di tonno",
+        "price": 8,
+        "code": "398"
+      },
+      {
+        "name": "Spiedino di pesce mix",
+        "price": 7,
+        "code": "399"
       }
     ],
-    "contorni": [
+    "OMELETTE": [
       {
-        "code": "103",
-        "name": "insalata con gamberi",
-        "price": 4
+        "name": "Omelette",
+        "price": 4,
+        "code": "500"
       },
       {
-        "code": "104",
-        "name": "insalata con granchio",
-        "price": 4
+        "name": "Omelette con gamberi",
+        "price": 4.5,
+        "code": "501"
       },
       {
-        "code": "105",
-        "name": "verdure mista alla piastra",
-        "price": 4.5
+        "name": "Omelette con polpa granchio",
+        "price": 4.5,
+        "code": "502"
       },
       {
-        "code": "106",
-        "name": "bambu con funghi",
-        "price": 4
-      },
-      {
-        "code": "106a",
-        "name": "funghi saltato",
-        "price": 4.5
-      },
-      {
-        "code": "107",
-        "name": "verdure mista saltati",
-        "price": 4
+        "name": "Omelette con pollo",
+        "price": 4.5,
+        "code": "503"
       }
     ],
-    "dessert": [
+    "INSALATA": [
       {
-        "code": "201",
+        "name": "Insalata salmone crudo e mango",
+        "price": 10,
+        "code": "504"
+      },
+      {
+        "name": "Insalata pesce misto crudo",
+        "price": 10,
+        "code": "505"
+      },
+      {
+        "name": "Insalata mista",
+        "price": 4.5,
+        "code": "506"
+      },
+      {
+        "name": "Insalata polpa granchio",
+        "price": 6,
+        "code": "507"
+      },
+      {
+        "name": "Insalata gamberi",
+        "price": 6.5,
+        "code": "508"
+      },
+      {
+        "name": "Bambu funghi alla piastra",
+        "price": 5,
+        "code": "509"
+      },
+      {
+        "name": "Verdure saltato alla piastra",
+        "price": 5,
+        "code": "510"
+      }
+    ],
+    "FRITTO": [
+      {
+        "name": "Pangrattato com gamberi",
+        "price": 6.5,
+        "code": "511"
+      },
+      {
+        "name": "Polpette di polipo takoyaki",
+        "price": 6.5,
+        "code": "512"
+      },
+      {
+        "name": "Chele di granchio",
+        "price": 4,
+        "code": "513"
+      },
+      {
+        "name": "Tempura misto",
+        "price": 5,
+        "code": "514"
+      }
+    ],
+    "DOLCE": [
+      {
+        "name": "Longanes au sirop",
+        "price": 4,
+        "code": "-1"
+      },
+      {
+        "name": "Lychee in syrup",
+        "price": 4,
+        "code": "-1"
+      },
+      {
+        "name": "More cinese",
+        "price": 4,
+        "code": "-1"
+      },
+      {
+        "name": "Nespolo in sciroppo",
+        "price": 4,
+        "code": "-1"
+      },
+      {
+        "name": "Macedonia cinese",
+        "price": 5,
+        "code": "-1"
+      },
+      {
+        "name": "Gelatina alle erbe",
+        "price": 3,
+        "code": "-1"
+      },
+      {
+        "name": "Sorbetto limone",
+        "price": 3.5,
+        "code": "-1"
+      },
+      {
+        "name": "Gelato tartufo nero",
+        "price": 4,
+        "code": "-1"
+      },
+      {
+        "name": "Gelato tartufo bianco",
+        "price": 4,
+        "code": "-1"
+      },
+      {
         "name": "Gelato fritto",
-        "price": 4
+        "price": 4,
+        "code": "-1"
       },
       {
-        "code": "202",
-        "name": "Latte fritto",
-        "price": 4
-      },
-      {
-        "code": "203",
         "name": "Nutella fritto",
-        "price": 4
+        "price": 4,
+        "code": "-1"
       },
       {
-        "code": "204",
-        "name": "Frutta mista fritti",
-        "price": 4
+        "name": "Frutta mista fritto",
+        "price": 4,
+        "code": "-1"
       },
       {
-        "code": "205",
-        "name": "Gelato tartufo nero e bianco",
-        "price": 4
-      },
-      {
-        "code": "206",
-        "name": "Macedonia mista",
-        "price": 4
-      },
-      {
-        "code": "207",
-        "name": "Ananas fresco",
-        "price": 4
+        "name": "Patate dolce fritto",
+        "price": 5,
+        "code": "-1"
       }
     ]
   }

@@ -476,6 +476,7 @@ input:checked~.toggle-right {
 .toast-message {
   width: fit-content;
   flex: 1;
+  white-space: pre-line;
 }
 
 /* END TOASTS  */
