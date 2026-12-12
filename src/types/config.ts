@@ -1,7 +1,8 @@
 import type { PokeSize } from "./context"
 
 export type AppConfig = PokeConfig & {
-  menu: MenuConfig
+  menu: MenuConfig,
+  menu_version: string
 }
 
 export type PokeConfig = {

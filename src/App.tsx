@@ -24,6 +24,7 @@ import { ToastProvider } from './context/ToastContext';
 import { FavoriteProvider } from './context/FavoriteContext';
 import { Menu } from './pages/Menu';
 import { PokeConfigurator } from './pages/PokeConfigurator';
+import { MenuMigration } from './components/MenuMigration';
 
 const config: AppConfig = appConfig;
 
@@ -33,46 +34,48 @@ export default function App() {
       <ModalProvider>
         <ThemeProvider>
           <AuthProvider>
-            <Router basename='poke-app-react'>
-              <Routes>
-                <Route path="/login" element={<Login />} />
-                <Route path="/register" element={<Registration />} />
+            <MenuMigration config={config}>
+              <Router basename='poke-app-react'>
+                <Routes>
+                  <Route path="/login" element={<Login />} />
+                  <Route path="/register" element={<Registration />} />
 
-                <Route element={<ProtectedRoute />}>
-
-                  <Route
-                    element={<CartProvider />}
-                  >
+                  <Route element={<ProtectedRoute />}>
 
                     <Route
-                      element={<FavoriteProvider />}
+                      element={<CartProvider />}
                     >
 
-                      <Route element={<SelectionProvider />}>
-                        <Route path="/" element={<Home />} />
-                        <Route path="/poke-configurator" element={<PokeConfigurator {...config} />} />
-                        <Route path="/menu" element={<Menu {...config} />} />
-                        <Route path="/cart" element={<Cart />} />
-                        <Route path="/favorites" element={<Favorites />} />
+                      <Route
+                        element={<FavoriteProvider />}
+                      >
+
+                        <Route element={<SelectionProvider />}>
+                          <Route path="/" element={<Home />} />
+                          <Route path="/poke-configurator" element={<PokeConfigurator {...config} />} />
+                          <Route path="/menu" element={<Menu {...config} />} />
+                          <Route path="/cart" element={<Cart />} />
+                          <Route path="/favorites" element={<Favorites />} />
+                        </Route>
+
                       </Route>
+
+                      <Route path='/shared-carts' element={<SharedCarts />} />
+                      <Route path='/cart/invite/:cartId/:cartName' element={<Invite />} />
 
                     </Route>
 
-                    <Route path='/shared-carts' element={<SharedCarts />} />
-                    <Route path='/cart/invite/:cartId/:cartName' element={<Invite />} />
+                    <Route path="/personal" element={<PersonalArea />} />
+                    <Route path="*" element={<NotFound />} />
 
                   </Route>
 
-                  <Route path="/personal" element={<PersonalArea />} />
-                  <Route path="*" element={<NotFound />} />
-
-                </Route>
-
-                <Route element={<ProtectedRoute roles={['admin']} />} >
-                  <Route path='/admin/users' element={<AdminUsersManagement />} />
-                </Route>
-              </Routes>
-            </Router>
+                  <Route element={<ProtectedRoute roles={['admin']} />} >
+                    <Route path='/admin/users' element={<AdminUsersManagement />} />
+                  </Route>
+                </Routes>
+              </Router>
+            </MenuMigration>
           </AuthProvider>
         </ThemeProvider>
       </ModalProvider>
